@@ -1,4 +1,4 @@
-# Oracle AP Automation Framework
+# Oracle AP SELENIUM Automation Framework
 
 **Author:** Muhammad Ahsan Subhani
 
